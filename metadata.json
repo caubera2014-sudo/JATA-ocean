@@ -1,0 +1,6 @@
+{
+  "name": "Caubera Ocean",
+  "description": "Aplicación móvil de información marítima en tiempo real: oleaje, viento, mareas, cámaras en vivo y análisis por IA.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

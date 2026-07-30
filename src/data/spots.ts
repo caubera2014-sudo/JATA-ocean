@@ -1,0 +1,121 @@
+import { CoastalSpot } from '../types';
+
+export const POPULAR_SPOTS: CoastalSpot[] = [
+  {
+    id: 'tarifa-los-lances',
+    name: 'Playa de Los Lances (Tarifa)',
+    region: 'Andalucía',
+    province: 'Cádiz',
+    country: 'España',
+    lat: 36.035,
+    lng: -5.626,
+    spotType: 'surf',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Kitesurf', 'Windsurf', 'Baño', 'Paseos'],
+    description: 'Capital europea del viento y el kitesurf. Unión entre el Océano Atlántico y el Mar Mediterráneo.'
+  },
+  {
+    id: 'mundaka-vizcaya',
+    name: 'Mundaka (Reserva de Urdaibai)',
+    region: 'País Vasco',
+    province: 'Bizkaia',
+    country: 'España',
+    lat: 43.407,
+    lng: -2.698,
+    spotType: 'surf',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Surf de Ola Izquierda', 'Fotografía', 'Vistas'],
+    description: 'La mejor ola izquierda de Europa en la desembocadura de la ría de Mundaka.'
+  },
+  {
+    id: 'barceloneta-barcelona',
+    name: 'Playa de la Barceloneta',
+    region: 'Cataluña',
+    province: 'Barcelona',
+    country: 'España',
+    lat: 41.378,
+    lng: 2.192,
+    spotType: 'beach',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Baño', 'Paddle Surf', 'Voley Playa', 'Chiringuitos'],
+    description: 'La playa urbana más icónica de Barcelona con todos los servicios y webcam en tiempo real.'
+  },
+  {
+    id: 'san-sebastian-concha',
+    name: 'Playa de La Concha (San Sebastián)',
+    region: 'País Vasco',
+    province: 'Gipuzkoa',
+    country: 'España',
+    lat: 43.316,
+    lng: -1.986,
+    spotType: 'cove',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Baño Seguro', 'Natación', 'Paseos', 'Regatas'],
+    description: 'Una de las bahías más hermosas del mundo, protegida de las marejadas fuertes por la Isla de Santa Clara.'
+  },
+  {
+    id: 'canarias-el-medano',
+    name: 'El Médano (Tenerife)',
+    region: 'Canarias',
+    province: 'Santa Cruz de Tenerife',
+    country: 'España',
+    lat: 28.045,
+    lng: -16.536,
+    spotType: 'surf',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Windsurf', 'Wing Foil', 'Kitesurf', 'Baño'],
+    description: 'Playa natural de arena dorada con alisios constantes durante casi todo el año.'
+  },
+  {
+    id: 'cadiz-la-barrosa',
+    name: 'Playa de La Barrosa (Chiclana)',
+    region: 'Andalucía',
+    province: 'Cádiz',
+    country: 'España',
+    lat: 36.354,
+    lng: -6.168,
+    spotType: 'beach',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Familia', 'Atardeceres', 'Baño', 'Deportes acuáticos'],
+    description: 'Extensa playa atlántica de 8 km de arena fina y aguas cristalinas.'
+  },
+  {
+    id: 'costa-brava-calella',
+    name: 'Calella de Palafrugell',
+    region: 'Cataluña',
+    province: 'Girona',
+    country: 'España',
+    lat: 41.889,
+    lng: 3.185,
+    spotType: 'cove',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Snorkel', 'Buceo', 'Kayak', 'Cala pintoresca'],
+    description: 'Antiguo pueblo de pescadores en la Costa Brava con calas resguardadas y agua turquesa.'
+  },
+  {
+    id: 'coruna-riazor',
+    name: 'Playa de Riazor (A Coruña)',
+    region: 'Galicia',
+    province: 'A Coruña',
+    country: 'España',
+    lat: 43.368,
+    lng: -8.412,
+    spotType: 'surf',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Bodyboard', 'Surf', 'Paseo Marítimo'],
+    description: 'Playa urbana atlántica abierta al golfo Ártabro con gran oleaje de mar abierto.'
+  },
+  {
+    id: 'palma-playa-de-palma',
+    name: 'Playa de Palma (Mallorca)',
+    region: 'Islas Baleares',
+    province: 'Baleares',
+    country: 'España',
+    lat: 39.525,
+    lng: 2.735,
+    spotType: 'beach',
+    webcamSnapshotUrl: 'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80',
+    popularFor: ['Aguas calmas', 'Baño familiar', 'Paddle Surf'],
+    description: 'Playa mediterránea de arena blanca y aguas poco profundas ideal para el baño tranquilo.'
+  }
+];

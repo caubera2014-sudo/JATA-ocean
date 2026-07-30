@@ -1,0 +1,21 @@
+{
+  "short_name": "CauberaOcean",
+  "name": "Caubera Ocean - Estado del Mar",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#001219",
+  "theme_color": "#003d5b",
+  "display": "standalone",
+  "orientation": "portrait"
+}
